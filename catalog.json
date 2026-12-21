@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "studio": "LowStamina",
-  "updated_at": "2026-12-21T18:52:45.358Z",
+  "updated_at": "2026-12-21T20:09:18.735Z",
   "launcher": {
     "min_version": "0.2.0",
     "latest": "0.2.0"
@@ -247,17 +247,25 @@
       "id": "castle-of-destiny",
       "name": "Castle of Destiny",
       "status": "released",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "synopsis": "Derrote monstros, ganhe experiência e, a cada nível, escolha entre três cartas para montar sua build. Um presente feito com carinho, agora no launcher.",
       "engine": "Unity 6",
       "genre": "Ação / Cartas",
-      "banner_url": null,
-      "icon_url": null,
-      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/castle-of-destiny-v0.1.0/castle-of-destiny-0.1.0.zip",
-      "sha256": "943b689305a0680dcbef5eef70c39c47258780b2bfed8f630b604f8fc4217a26",
-      "size_bytes": 40874462,
+      "banner_url": "assets/castle-of-destiny/banner.png",
+      "icon_url": "assets/castle-of-destiny/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/castle-of-destiny-v0.1.1/castle-of-destiny-0.1.1.zip",
+      "sha256": "a01b1137b672fea508208f3279cefbff545ccb2dcac8b94e97462e06280e7646",
+      "size_bytes": 115416283,
       "executable": "CastleOfDestiny.exe",
       "changelog": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-21",
+          "notes": [
+            "Corrige build sem modelos 3D e músicas (arquivos do Git LFS não estavam incluídos).",
+            "Projeto atualizado para Unity 6000.3."
+          ]
+        },
         {
           "version": "0.1.0",
           "date": "2026-12-21",
