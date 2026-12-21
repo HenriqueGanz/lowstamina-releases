@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "Primeira versão do novo launcher retrô.",
+  "pub_date": "2026-12-21T19:04:00.874Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdnhRUmdYMWxkREVvblQwNEowb2l4djlUTGxrckwwbmxGMkM2SnNDcUQyMnVkQ25hWGNZSWN4OUFJcnczNGNjNGRka2dTVmE1UGpQbkQrUnNhUVhBMkVZL3JPY1pJN2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc5ODQwCWZpbGU6TG93U3RhbWluYSBMYXVuY2hlcl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKb2JaR3pQU2FNbEY2Mi93am1xdzIveHB4YmNjSVcwWlBNZEpLdWo2b3J4UTFwSis4TjhIVi9MOS95bExhUWtWTFU0RlU1cDZITENmbFJQbHdpSkhVRFE9PQo=",
+      "url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/launcher-v0.2.0/LowStaminaLauncher_0.2.0_x64-setup.exe"
+    }
+  }
+}

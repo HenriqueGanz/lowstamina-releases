@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "studio": "LowStamina",
+  "updated_at": "2026-12-21T18:52:45.358Z",
+  "launcher": {
+    "min_version": "0.2.0",
+    "latest": "0.2.0"
+  },
+  "games": [
+    {
+      "id": "gem-isle",
+      "name": "Gem Isle",
+      "status": "beta",
+      "version": "0.4.1",
+      "synopsis": "Uma ilhazinha flutuante low-poly que mora no canto da sua tela. Robôs mineram gemas brilhantes enquanto você trabalha — automatize, expanda os veios e acompanhe sua ilha crescer ao longo do dia.",
+      "engine": "Godot 4.8",
+      "genre": "Incremental / Automação",
+      "banner_url": "assets/gem-isle/banner.png",
+      "icon_url": "assets/gem-isle/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/gem-isle-v0.4.1/gem-isle-0.4.1.zip",
+      "sha256": "565cf6cecf85f159b240a6a76a646748140d7684bde0a99da8a358b549177660",
+      "size_bytes": 42930904,
+      "executable": "GemIsle.exe",
+      "changelog": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-21",
+          "notes": [
+            "v0.9 step 1: 4-stage Tier props on every model, Polisher/Jeweler split, green smoke",
+            "v0.8 step 9: jeweler, splitter, i18n, coffee break, cancel, diegetic audio (draft)",
+            "v0.8 step 8: grass tufts, robot/terrain refinements, verification & economy audit tools",
+            "v0.8 step 7: per-robot focus in the Robots list (polisher picks the jewel), own clips per task",
+            "v0.8 step 6: Crane backs up to its load, grabs it with the magnet and tows it to the new spot",
+            "v0.8 step 5: front-side work spots, tier-scaled vein heat, calmer grass, working PSSM shadows, drawer wheel scroll, Blender belt corners"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castle-of-memories",
+      "name": "Castle of Memories",
+      "status": "beta",
+      "version": "0.2.1",
+      "synopsis": "Atravesse ruínas em voxel, enfrente criaturas nascidas de memórias corrompidas e colete as palavras que abrem o caminho para as áreas seguintes do castelo.",
+      "engine": "Godot 4.7",
+      "genre": "Ação / Exploração 3D",
+      "banner_url": "assets/castle-of-memories/banner.png",
+      "icon_url": "assets/castle-of-memories/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/castle-of-memories-v0.2.1/castle-of-memories-0.2.1.zip",
+      "sha256": "8e841afa6fa77c17aec8e1e85d386b724b82cada134c45e8958566d3e3349dc4",
+      "size_bytes": 84551714,
+      "executable": "CastleOfMemories.exe",
+      "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-21",
+          "notes": [
+            "feat(ui): vitrine 3d do inventario, cabecalho com vida/mana, cards de efeitos e pausa via Tab/I",
+            "feat(combat): damage types, attack speed, test weapons, boss/puzzle fixes, and retro shader refactor",
+            "fix(coop): stabilize client starter gear, pause unfreeze, combo clips, and team respawn",
+            "feat(coop): direct-ip LAN multiplayer, player 2 sync/revive, and combat/puzzle replication",
+            "feat(progression): arena and coop unlock progression, main menu locks, puzzle sandbox, and pipeline docs",
+            "feat(quests): companion carry mechanics, fallen body, and resurrection fountain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quest-of-memories",
+      "name": "Quest of Memories",
+      "status": "demo",
+      "version": "0.1.0",
+      "synopsis": "RPG de ação e investigação em primeira pessoa num reino Magitek angelical nas nuvens. Combate exigente com escudo, arco e magia, puzzles e uma história sobre memórias perdidas.",
+      "engine": "Godot 4.7",
+      "genre": "RPG de Ação em 1ª Pessoa",
+      "banner_url": "assets/quest-of-memories/banner.png",
+      "icon_url": "assets/quest-of-memories/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/quest-of-memories-v0.1.0/quest-of-memories-0.1.0.zip",
+      "sha256": "8317e9d4c5b010179fcf6dbb64b6fffc11ea4f91c42fd51ee2d86e09bcf1f4e2",
+      "size_bytes": 161818196,
+      "executable": "QuestOfMemories.exe",
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21",
+          "notes": [
+            "Rodada 5: mãos, morte, mundo do Arquiteto, conquistas e Natal",
+            "Vestimentas, status nas armas e hotbar que guarda consumíveis",
+            "Efeito de tela Dark Fantasy e performance: metade dos draw calls",
+            "Personagens viram a sprite para o lado em que andam",
+            "Inventário: ícones em atlas no tamanho de cada item, girar, largar, dividir e organizar",
+            "Interação e itens no chão: camada própria, interação de perto e itens que não bloqueiam tiros"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-lost-manuscript",
+      "name": "The Lost Manuscript",
+      "status": "released",
+      "version": "0.2.1",
+      "synopsis": "Uma aventura em voxel em busca de um manuscrito perdido: explore masmorras, enfrente inimigos e desvende os segredos guardados nas páginas que faltam.",
+      "engine": "Godot 4.6",
+      "genre": "RPG de Aventura",
+      "banner_url": "assets/the-lost-manuscript/banner.png",
+      "icon_url": "assets/the-lost-manuscript/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/the-lost-manuscript-v0.2.1/the-lost-manuscript-0.2.1.zip",
+      "sha256": "49c8cd1468b21ea51dbed241fbf8308f15f13a715b84b301037d1e7e879f7f21",
+      "size_bytes": 75966373,
+      "executable": "TheLostManuscript.exe",
+      "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-21",
+          "notes": [
+            "fix: correcao de level 2 e puzzle feat: melhoria de UI",
+            "feat: the lost manuscript v0.2",
+            "feat: template finalizado",
+            "feat: initial map blockage feat: initial item icons feat: added warrior and animations to scene",
+            "feat: muitas features até o modulo de melhorar o visual",
+            "first commit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "battlestar",
+      "name": "BattleStar",
+      "status": "demo",
+      "version": "0.1.0",
+      "synopsis": "Pilote sua nave pela Via Láctea, desvie de enxames inimigos e dispare lasers até o último chefe. Arcade espacial direto ao ponto.",
+      "engine": "Godot 4.6",
+      "genre": "Shooter Espacial",
+      "banner_url": "assets/battlestar/banner.png",
+      "icon_url": "assets/battlestar/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/battlestar-v0.1.0/battlestar-0.1.0.zip",
+      "sha256": "7d9f05372f0b30601c7fcc0f126c2e9f514ae7ca38b426fbe328a8c621c08bbf",
+      "size_bytes": 32162597,
+      "executable": "game.exe",
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-10-09",
+          "notes": [
+            "Primeira build jogável (Build_v0)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "confidential-archive-day-9",
+      "name": "Confidential Archive: Day 9",
+      "status": "released",
+      "version": "1.0.0",
+      "synopsis": "Nono dia no arquivo confidencial. Investigue a sala, encontre pistas, decifre o teclado numérico e descubra o que estão tentando esconder antes que o expediente acabe.",
+      "engine": "Godot",
+      "genre": "Investigação / Puzzle",
+      "banner_url": "assets/confidential-archive-day-9/banner.png",
+      "icon_url": "assets/confidential-archive-day-9/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/confidential-archive-day-9-v1.0.0/confidential-archive-day-9-1.0.0.zip",
+      "sha256": "bc52b10e7c24af37b32bde070b009bf6525cedcf2c343ec5756e18004d7bca78",
+      "size_bytes": 49502136,
+      "executable": "confidential-archive-day-9.exe",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-09-12",
+          "notes": [
+            "Versão da game jam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "together-is-better",
+      "name": "Together is Better",
+      "status": "beta",
+      "version": "0.1.0",
+      "synopsis": "Roguelite de arena cooperativo: junte-se a um amigo, escolha cartas de melhoria, atravesse criptas e dunas e derrote chefes que só caem com trabalho em equipe.",
+      "engine": "Godot 4.6",
+      "genre": "Roguelite Co-op",
+      "banner_url": "assets/together-is-better/banner.png",
+      "icon_url": "assets/together-is-better/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/together-is-better-v0.1.0/together-is-better-0.1.0.zip",
+      "sha256": "da9131a5a7bb52f25a154101c74ab055f2865e365f6303261aaee087e16542e5",
+      "size_bytes": 36425243,
+      "executable": "Together is better.exe",
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-10-19",
+          "notes": [
+            "Primeira build pública."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verossimilhanca",
+      "name": "Verossimilhança",
+      "status": "released",
+      "version": "1.0.0",
+      "synopsis": "Uma casa comum, um dia comum — até que os detalhes começam a não fazer sentido. Explore, observe e decida no que acreditar.",
+      "engine": "Godot",
+      "genre": "Narrativo / Suspense",
+      "banner_url": "assets/verossimilhanca/banner.png",
+      "icon_url": "assets/verossimilhanca/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/verossimilhanca-v1.0.0/verossimilhanca-1.0.0.zip",
+      "sha256": "9152b9c04429cd108bf16b74aa575bdc4ff40cb6bccf36951d81a32b292413a3",
+      "size_bytes": 115810465,
+      "executable": "build.exe",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-02-01",
+          "notes": [
+            "Build final (build_v1)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space-clicker",
+      "name": "Space Clicker",
+      "status": "released",
+      "version": "1.0.0",
+      "synopsis": "Clique, minere asteroides e compre melhorias para sua frota espacial. Um idle game rápido para relaxar entre uma tarefa e outra.",
+      "engine": "Python + Pygame",
+      "genre": "Clicker / Idle",
+      "banner_url": "assets/space-clicker/banner.png",
+      "icon_url": "assets/space-clicker/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/space-clicker-v1.0.0/space-clicker-1.0.0.zip",
+      "sha256": "8b795aeb95f8dd770836369ea071916fb3cee5cedbe61ad982af871187ef391d",
+      "size_bytes": 141994403,
+      "executable": "main.exe",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-03-23",
+          "notes": [
+            "Lançamento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castle-of-destiny",
+      "name": "Castle of Destiny",
+      "status": "released",
+      "version": "0.1.0",
+      "synopsis": "Derrote monstros, ganhe experiência e, a cada nível, escolha entre três cartas para montar sua build. Um presente feito com carinho, agora no launcher.",
+      "engine": "Unity 6",
+      "genre": "Ação / Cartas",
+      "banner_url": null,
+      "icon_url": null,
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/castle-of-destiny-v0.1.0/castle-of-destiny-0.1.0.zip",
+      "sha256": "943b689305a0680dcbef5eef70c39c47258780b2bfed8f630b604f8fc4217a26",
+      "size_bytes": 40874462,
+      "executable": "CastleOfDestiny.exe",
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21",
+          "notes": [
+            "Castle of destiny delivered version",
+            "Adicionado barra de vida, barra de experiencia; Monstros nao dropam cartas, dropam exp e ao upar voce pode escolher entre 3 cartas; Adicionado tela de selecao de cartas",
+            "logica de inventario, equipar itens",
+            "Renovacao da gameplay, nova cena com personagens, animacoes e uma arma 100% autonomos.",
+            "cena",
+            "ajustes no inventario, criacao das magias de gelo e trovao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fantasy-rpg",
+      "name": "Tarô: Árvore da Vida",
+      "status": "in_development",
+      "version": "0.0.0",
+      "synopsis": "MMORPG de ação em primeira pessoa inspirado no Tarô e na Árvore da Vida: dungeons cooperativas, chefes Arcanos e progressão coletiva entre os planos.",
+      "engine": "Godot 4.7",
+      "genre": "MMORPG Dark Fantasy",
+      "banner_url": "assets/fantasy-rpg/banner.png",
+      "icon_url": "assets/fantasy-rpg/icon.png",
+      "download_url": null,
+      "sha256": null,
+      "size_bytes": null,
+      "executable": null,
+      "changelog": []
+    },
+    {
+      "id": "questify",
+      "name": "Questify",
+      "status": "in_development",
+      "version": "0.0.0",
+      "synopsis": "RPG social isométrico em 3D: suas tarefas viram baús de missão, sua equipe vira um grupo de aventureiros numa taverna aconchegante.",
+      "engine": "Godot 4.6",
+      "genre": "RPG Social",
+      "banner_url": "assets/questify/banner.png",
+      "icon_url": "assets/questify/icon.png",
+      "download_url": null,
+      "sha256": null,
+      "size_bytes": null,
+      "executable": null,
+      "changelog": []
+    }
+  ]
+}
