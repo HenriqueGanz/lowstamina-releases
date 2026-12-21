@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "studio": "LowStamina",
-  "updated_at": "2026-12-21T20:09:18.735Z",
+  "updated_at": "2026-12-21T20:41:42.527Z",
   "launcher": {
     "min_version": "0.2.0",
     "latest": "0.2.0"
@@ -32,35 +32,6 @@
             "v0.8 step 7: per-robot focus in the Robots list (polisher picks the jewel), own clips per task",
             "v0.8 step 6: Crane backs up to its load, grabs it with the magnet and tows it to the new spot",
             "v0.8 step 5: front-side work spots, tier-scaled vein heat, calmer grass, working PSSM shadows, drawer wheel scroll, Blender belt corners"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "castle-of-memories",
-      "name": "Castle of Memories",
-      "status": "beta",
-      "version": "0.2.1",
-      "synopsis": "Atravesse ruínas em voxel, enfrente criaturas nascidas de memórias corrompidas e colete as palavras que abrem o caminho para as áreas seguintes do castelo.",
-      "engine": "Godot 4.7",
-      "genre": "Ação / Exploração 3D",
-      "banner_url": "assets/castle-of-memories/banner.png",
-      "icon_url": "assets/castle-of-memories/icon.png",
-      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/castle-of-memories-v0.2.1/castle-of-memories-0.2.1.zip",
-      "sha256": "8e841afa6fa77c17aec8e1e85d386b724b82cada134c45e8958566d3e3349dc4",
-      "size_bytes": 84551714,
-      "executable": "CastleOfMemories.exe",
-      "changelog": [
-        {
-          "version": "0.2.1",
-          "date": "2026-12-21",
-          "notes": [
-            "feat(ui): vitrine 3d do inventario, cabecalho com vida/mana, cards de efeitos e pausa via Tab/I",
-            "feat(combat): damage types, attack speed, test weapons, boss/puzzle fixes, and retro shader refactor",
-            "fix(coop): stabilize client starter gear, pause unfreeze, combo clips, and team respawn",
-            "feat(coop): direct-ip LAN multiplayer, player 2 sync/revive, and combat/puzzle replication",
-            "feat(progression): arena and coop unlock progression, main menu locks, puzzle sandbox, and pipeline docs",
-            "feat(quests): companion carry mechanics, fallen body, and resurrection fountain"
           ]
         }
       ]
@@ -276,6 +247,54 @@
             "Renovacao da gameplay, nova cena com personagens, animacoes e uma arma 100% autonomos.",
             "cena",
             "ajustes no inventario, criacao das magias de gelo e trovao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bubble-makers",
+      "name": "Bubble Makers",
+      "status": "released",
+      "version": "0.1.0",
+      "synopsis": "Robô de Água e Robô de Sabão, lado a lado no mesmo teclado: prendam os inimigos em bolhas antes que eles cerquem vocês. Cooperação local, caótica e divertida.",
+      "engine": "Unity 6",
+      "genre": "Ação Co-op Local",
+      "banner_url": "assets/bubble-makers/banner.png",
+      "icon_url": "assets/bubble-makers/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/bubble-makers-v0.1.0/bubble-makers-0.1.0.zip",
+      "sha256": "981b2fac7e52b956c8ebe87de683102c8ae5598a1bfb2a4a5bb542108af5ba0a",
+      "size_bytes": 68134015,
+      "executable": "BubbleMakers.exe",
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2025-01-26",
+          "notes": [
+            "Primeira build no launcher."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "youve-been-here",
+      "name": "You've Been Here",
+      "status": "released",
+      "version": "1.0.0",
+      "synopsis": "Salas que parecem familiares demais. Explore espaços liminares, observe cada detalhe e responda: você já esteve aqui?",
+      "engine": "Unity",
+      "genre": "Suspense / Exploração",
+      "banner_url": "assets/youve-been-here/banner.png",
+      "icon_url": "assets/youve-been-here/icon.png",
+      "download_url": "https://github.com/HenriqueGanz/lowstamina-releases/releases/download/youve-been-here-v1.0.0/youve-been-here-1.0.0.zip",
+      "sha256": "705ca456845db80828df503f7d21b3ab1c70b72139006a91af76b3c880dfd196",
+      "size_bytes": 74377364,
+      "executable": "LiminalRooms.exe",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-21",
+          "notes": [
+            "Lançamento no launcher."
           ]
         }
       ]
